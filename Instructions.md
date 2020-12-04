@@ -22,3 +22,12 @@ Edit /etc/modules/ and add these 2 to the bottom if they don't exist. save the f
 w1_gpio
 w1_therm
 
+modify /boot/config.txt to enable the use of the GPIO pins (to activate them)
+
+dtoverlay=w1-gpio,gpiopin=4
+dtoverlay=w1-gpio,gpiopin=26
+
+the first line is for the standard usage of gpiopin 4 which is basically whatever every wiring guide uses for the 1 wire bus system. the additional line is to enable me to use gpiopin 26 as I will be attaching both ds18b20 sensors (can share the gpiopin4) and 1 dht22 (must have dedicated 1 wire bus on 26)
+
+
+
