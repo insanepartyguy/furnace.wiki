@@ -20,11 +20,11 @@ Create a file called wpa_supplicant.conf and place it on the root of the pi as w
 
 Edit /etc/modules/
 
-`
+
 # /etc/modules: kernel modules to load at boot time.
 #
 # This file contains the names of kernel modules that should be loaded
 # at boot time, one per line. Lines beginning with "#" are ignored.
 w1_gpio
 w1_therm
-`
+
