@@ -18,6 +18,8 @@ it does not need any file extension or any contents. it's existence at boot will
 ## wifi configuration
 Create a file called wpa_supplicant.conf and place it on the root of the pi as well. these values will be read into the raspberry pi wifi configuration at boot. the file is deleted afterwards. You can supply multiple values if you want it to try more then one wifi connection. I have a sample in the files section.
 
+
+## ### Sensor configuration
 Edit /etc/modules/ and add these 2 to the bottom if they don't exist. save the file.
 `w1_gpio`
 `w1_therm`
