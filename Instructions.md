@@ -29,10 +29,10 @@ dtoverlay=w1-gpio,gpiopin=26
 
 the first line is for the standard usage of gpiopin 4 which is basically whatever every wiring guide uses for the 1 wire bus system. the additional line is to enable me to use gpiopin 26 as I will be attaching both ds18b20 sensors (can share the gpiopin4) and 1 dht22 (must have dedicated 1 wire bus on 26)
 
+below is required for the DHT22 sensor to function
 
-
-`git clone https://github.com/adafruit/Adafruit_Python_DHT.git
-cd Adafruit_Python_DHT
-sudo apt-get update
-sudo apt-get install build-essential python-dev
-sudo python setup.py install`
+`git clone https://github.com/adafruit/Adafruit_Python_DHT.git`
+`cd Adafruit_Python_DHT`
+`sudo apt-get update`
+`sudo apt-get install build-essential python-dev`
+`sudo python setup.py install`
